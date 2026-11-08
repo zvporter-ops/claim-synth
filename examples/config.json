@@ -1,0 +1,18 @@
+{
+  "speakers": ["Ada"],
+  "concept_mapping": {
+    "onboarding": "Onboarding",
+    "pricing": "Pricing",
+    "renewal": "Renewals"
+  },
+  "teaching_patterns": [
+    "\\b(the key|the principle|the process)\\b",
+    "\\b(when a customer|when you|when someone)\\b",
+    "\\b(signal|framework|method)\\b"
+  ],
+  "topic_keywords": ["pricing", "renewal", "onboarding"],
+  "min_words": 12,
+  "max_words": 60,
+  "max_claims_per_concept": 3,
+  "section_header": "Transcript support"
+}

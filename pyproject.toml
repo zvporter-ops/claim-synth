@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claim-synth"
+version = "0.1.0"
+description = "Route methodology claims from speaker-labelled transcripts into markdown concept pages, idempotently."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+claim-synth = "claim_synth.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["claim_synth*"]
